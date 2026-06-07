@@ -1,0 +1,6 @@
+# Bun configuration
+[build]
+target = "bun"
+
+[dev]
+reload = true
